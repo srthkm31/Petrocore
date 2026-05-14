@@ -135,7 +135,7 @@ const ContactPage = () => {
               </h4>
             </div>
             <div className="space-y-1 text-sm md:text-base font-bold leading-tight">
-              <p>admin@petrocore.in</p>
+              <p>info@petrocore.in</p>
             </div>
           </div>
 
@@ -174,7 +174,7 @@ const ContactPage = () => {
               </h4>
             </div>
             <div className="space-y-1 text-sm md:text-base font-bold leading-tight">
-              <p>Mon - Fri: 8AM - 6PM</p>
+              <p>Mon - Sat: 10AM - 6PM</p>
             </div>
           </div>
         </section>
@@ -187,7 +187,7 @@ const ContactPage = () => {
 
             <p className="text-neutral-500 font-medium">
               Fill out the form below and our team will get back to you within
-              24 hours.
+              48 hours.
             </p>
           </header>
 
@@ -257,6 +257,7 @@ const ContactPage = () => {
                   className={inputStyles}
                   value={formData.phone}
                   onChange={handleChange}
+                  required
                 />
               </div>
             </div>
@@ -283,6 +284,7 @@ const ContactPage = () => {
                   className={`${inputStyles} appearance-none cursor-pointer pr-10`}
                   value={formData.service}
                   onChange={handleChange}
+                  required
                 >
                   <option value="">Select a service</option>
 

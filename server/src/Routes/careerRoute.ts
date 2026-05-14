@@ -22,7 +22,7 @@ router.post("/resume", upload.single("resume"), async (req, res) => {
 
     await transporter.sendMail({
       from: `"Petrocore Workforce Solutions" <${process.env.SMTP_USER}>`,
-      to: "itssrthk2312@gmail.com",
+      to: "hr@petrocore.in",
       subject: `New Resume Submission - ${req.file.originalname}`,
       html: `
       <div style="font-family: Arial, sans-serif; padding: 20px;">

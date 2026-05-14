@@ -6,15 +6,20 @@ const router = express.Router();
 router.post("/contact", async (req, res) => {
   try {
     const { fullName, email, phone, company, service, message } = req.body;
-    if (!fullName || !email || !phone || !company || !service || !message) {
+    if (!fullName || !email || !phone || !service || !message) {
       return res.status(400).json({
         success: false,
         message: "All fields are required",
       });
     }
     const info = await transporter.sendMail({
-      from: `"Petrocore Solutions" <${process.env.SMTP_USER}>`,
-      to: ["itssrthk2312@gmail.com", "23051537@kiit.ac.in"],
+      from: `"Petrocore Workforce Solutions" <${process.env.SMTP_USER}>`,
+      to: [
+        "tarun@petrocore.in",
+        "akumar@petrocore.in",
+        "info@petrocore.in",
+        "admin@petrocore.in",
+      ],
       subject: `New contact form submission - ${fullName}`,
       html: `
       <!DOCTYPE html>
@@ -208,7 +213,10 @@ router.post("/contact", async (req, res) => {
       message: "Email sent successfully",
     });
   } catch (error) {
-    res.status(500).json({ error });
+    res.status(500).json({
+      success: false,
+      message: "Failed to send message",
+    });
   }
 });
 

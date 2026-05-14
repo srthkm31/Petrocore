@@ -106,7 +106,7 @@ const PetrocoreFooter = () => {
                   href="mailto:admin@petrocore.in"
                   className="hover:text-white transition-colors"
                 >
-                  admin@petrocore.in
+                  info@petrocore.in
                 </a>
               </li>
               <li className="flex items-center gap-4">

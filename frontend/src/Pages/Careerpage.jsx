@@ -64,9 +64,14 @@ const Careerpage = () => {
         <h1 className="text-5xl font-black text-black tracking-tighter mb-3">
           Join the Team
         </h1>
-        <p className="text-zinc-500 text-lg">
-          We’re looking for innovators and problem solvers. Upload your CV to
-          start the conversation.
+        <p className="text-zinc-500 text-md">
+          We’re seeking dedicated professionals with passion for engineering,
+          drilling, and operational excellence in the oil & gas industry. Share
+          your CV with us.Our team will reach out to you shorlty.
+        </p>
+        <p className="text-black text-md pt-5">
+          Facing issues submitting your CV ? Email it directly to{" "}
+          <span className="font-bold">hr@petrocore.in</span>
         </p>
       </div>
 

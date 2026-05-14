@@ -1,19 +1,19 @@
 import React from "react";
-import { Route, Routes, BrowserRouter } from "react-router-dom";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Homepage from "./Pages/Homepage";
 import Servicepage from "./Pages/Servicepage";
-// import CaseStudyPage from "./Pages/CaseStudyPage";
 import Aboutpage from "./Pages/Aboutpage";
 import Contactpage from "./Pages/ContactPage";
 import Careerpage from "./Pages/Careerpage";
+import ScrollToTop from "./components/ScrollToTop";
 
 const App = () => {
   return (
     <BrowserRouter>
+      <ScrollToTop />
       <Routes>
         <Route path="/" element={<Homepage />} />
         <Route path="/services" element={<Servicepage />} />
-        {/* <Route path="/case-studies" element={<CaseStudyPage />} /> */}
         <Route path="/about" element={<Aboutpage />} />
         <Route path="/contact" element={<Contactpage />} />
         <Route path="/career" element={<Careerpage />} />

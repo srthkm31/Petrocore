@@ -82,8 +82,8 @@ const AboutPage = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-x-12 gap-y-6">
             {[
               {
-                label: "Experience",
-                text: "Experts with 15+ years experience and IOC/NOC exposure.",
+                label: "Expert Workforce",
+                text: "We have a team of skilled professionals with strong expertise in engineering, drilling, and oil & gas operations.",
               },
               {
                 label: "Environment",
